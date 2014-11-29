@@ -285,3 +285,10 @@ public class AppActivity extends Cocos2dxActivity {
 The main problem with this is that a cocos2d-x method such as `CCSize winSize = CCDirector::sharedDirector()->getWinSize()` will still get the size of the entire screen, not just the view/layout in which the game is running.  If the game math and sprite positioning is relative to winSize, then the above method of displaying banners will result in that math being inaccurate.
 
 There are probably multiple ways to use the above method to display banners and fix the positioning math.  One way might be to use JNI to get the game layout size and position elements according to that.  There must be a similar method in iOS if we would want this to play nice across platforms.
+
+Another completely different way to attack the problem would be to get the height of the banner and set the size of the game scene at runtime (would this logic take place in Java/Objective-C or C++?).
+
+Links that helped me out:
+http://stackoverflow.com/questions/2305395/laying-out-views-in-relativelayout-programmatically
+http://discuss.cocos2d-x.org/t/cocos3-0-tutorial-integrate-admob-google-play-services-with-cocos2d-x-v3-0-final/12798
+http://discuss.cocos2d-x.org/t/admob-integration-with-cocos2d-x-for-android/3199/36
