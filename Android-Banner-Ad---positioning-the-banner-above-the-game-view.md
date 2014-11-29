@@ -289,6 +289,6 @@ There are probably multiple ways to use the above method to display banners and 
 Another completely different way to attack the problem would be to get the height of the banner and set the size of the game scene at runtime (would this logic take place in Java/Objective-C or C++?).
 
 Links that helped me out:
-http://stackoverflow.com/questions/2305395/laying-out-views-in-relativelayout-programmatically
-http://discuss.cocos2d-x.org/t/cocos3-0-tutorial-integrate-admob-google-play-services-with-cocos2d-x-v3-0-final/12798
-http://discuss.cocos2d-x.org/t/admob-integration-with-cocos2d-x-for-android/3199/36
+* http://stackoverflow.com/questions/2305395/laying-out-views-in-relativelayout-programmatically
+* http://discuss.cocos2d-x.org/t/cocos3-0-tutorial-integrate-admob-google-play-services-with-cocos2d-x-v3-0-final/12798
+* http://discuss.cocos2d-x.org/t/admob-integration-with-cocos2d-x-for-android/3199/36
