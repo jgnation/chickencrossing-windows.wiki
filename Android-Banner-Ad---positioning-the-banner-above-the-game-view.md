@@ -5,7 +5,7 @@ Currently, the only tutorials available on the cocos2d-x site describe displayin
   <LinearLayout>game</LinearLayout>
 </RelativeLayout>
 ```
-To achieve this, change Cocos2dxActivity to look something like this (changes are mostly in `init` and the `abstract getBannerView` method:
+To achieve this, change Cocos2dxActivity to look something like this (changes are mostly in `init` and the `abstract getBannerView` method):
 ```
 package org.cocos2dx.lib;
 //imports here
