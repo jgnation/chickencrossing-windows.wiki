@@ -1,1 +1,1 @@
-asfd
+* When possible, prefer objects allocated on the stack over those allocated on the heap.
