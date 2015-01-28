@@ -12,3 +12,7 @@ Google Docs
 
 * http://developer.android.com/google/play/billing/api.html#producttype
 * http://developer.android.com/google/play/billing/billing_admin.html
+
+Price formatting:
+* http://stackoverflow.com/questions/17039119/how-to-get-separate-price-and-currency-information-for-an-in-app-purchase
+* http://android-developers.blogspot.com/2012/12/in-app-billing-version-3.html
