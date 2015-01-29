@@ -12,6 +12,8 @@ Google Docs
 * http://developer.android.com/google/play/billing/api.html#producttype
 * http://developer.android.com/google/play/billing/billing_admin.html
 * Sandbox test purchases: http://developer.android.com/google/play/billing/billing_testing.html#test-purchases}
+* Test purchases: http://stackoverflow.com/questions/23215913/testing-android-in-app-billing-real-purchases
+* http://www.techotopia.com/index.php/Integrating_Google_Play_In-app_Billing_into_an_Android_Application_%E2%80%93_A_Tutorial
 
 Price formatting:
 * http://stackoverflow.com/questions/17039119/how-to-get-separate-price-and-currency-information-for-an-in-app-purchase
