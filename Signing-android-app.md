@@ -32,3 +32,7 @@ You do not need Android Studio to sign your app. You can sign your app from the 
     zipalign ensures that all uncompressed data starts with a particular byte alignment relative to the start of the file, which reduces the amount of RAM consumed by an app.
 
 **NOTE:** An apk build from eclipse is already signed _in debug mode_.  An apk signed in debug mode cannot be uploaded to the Google Play Developer Console. To create a _release_ version of the apk, right click the project in eclipse and go to **Export > Android > Export Android Application** and follow the directions.
+
+**NOTE:** Oddly, when exporting an android app from eclipse, I received the following error:
+```Conversion to Dalvik format failed with error 1```.  I fixed this by turn off the _Build Automatically_ feature under the eclipse menu **Project > Build Automatically**.  Don't forget to turn it back on after exporting!
+http://stackoverflow.com/questions/2680827/conversion-to-dalvik-format-failed-with-error-1-on-external-jar
