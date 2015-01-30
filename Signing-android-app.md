@@ -30,3 +30,5 @@ You do not need Android Studio to sign your app. You can sign your app from the 
     $ zipalign -v 4 your_project_name-unaligned.apk your_project_name.apk
 
     zipalign ensures that all uncompressed data starts with a particular byte alignment relative to the start of the file, which reduces the amount of RAM consumed by an app.
+
+**NOTE:** An apk build from eclipse is already signed _in debug mode_.  An apk signed in debug mode cannot be uploaded to the Google Play Developer Console.
