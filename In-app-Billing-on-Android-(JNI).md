@@ -19,3 +19,7 @@ Price formatting:
 * http://stackoverflow.com/questions/17039119/how-to-get-separate-price-and-currency-information-for-an-in-app-purchase
 * http://android-developers.blogspot.com/2012/12/in-app-billing-version-3.html
 * http://stackoverflow.com/questions/9402172/android-market-in-app-purchase-how-to-get-the-currency-a-user-will-pay-in
+
+Launch checklist: http://developer.android.com/distribute/tools/launch-checklist.html
+
+Signing the app: http://developer.android.com/tools/publishing/app-signing.html#releasecompile
