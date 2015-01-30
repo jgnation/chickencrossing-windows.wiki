@@ -31,4 +31,4 @@ You do not need Android Studio to sign your app. You can sign your app from the 
 
     zipalign ensures that all uncompressed data starts with a particular byte alignment relative to the start of the file, which reduces the amount of RAM consumed by an app.
 
-**NOTE:** An apk build from eclipse is already signed _in debug mode_.  An apk signed in debug mode cannot be uploaded to the Google Play Developer Console.
+**NOTE:** An apk build from eclipse is already signed _in debug mode_.  An apk signed in debug mode cannot be uploaded to the Google Play Developer Console. To create a _release_ version of the apk, right click the project in eclipse and go to **Export > Android > Export Android Application** and follow the directions.
