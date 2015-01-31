@@ -1,0 +1,1 @@
+Sometimes eclipse ADT will say "Android SDK Content Loader: 0%" and it will be stuck there.  I fixed this by starting/stopping adb.
