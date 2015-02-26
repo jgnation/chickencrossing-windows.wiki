@@ -7,4 +7,4 @@ Android:
 * Update the version number in the AndroidManifest file
 
 iOS:
-* Update build number
+* Update build and version number
