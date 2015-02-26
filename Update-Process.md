@@ -8,3 +8,5 @@ Android:
 
 iOS:
 * Update build and version number
+* Create a "New Version" of the app in iTunes Connect
+* Submit the updated archive with Xcode
